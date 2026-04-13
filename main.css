@@ -1,0 +1,43 @@
+.hero {
+    width: 100%;
+    color: white;
+    background-color: #252420;
+}
+
+.rasm {
+    width: 200px;
+    height: 200px;
+}
+
+.span2 {
+    color: #FF7500;
+}
+
+.ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.k {
+    text-decoration: none;
+}
+
+.button1 {
+    width: 150px;
+    height: 30px;
+    background-color: #FF7500;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+}
+
+.button2 {
+    width: 150px;
+    height: 30px;
+    margin-bottom: 10px;
+    background-color: #FF7500;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+}
